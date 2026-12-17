@@ -35,19 +35,21 @@ Download the `.zip` for your platform from the **[Latest Release](https://github
 After downloading your `.zip`, paste this prompt into Antigravity, Claude Code, or Codex:
 
 ```text
-Install the Polyglot plugin from the .zip archive matching your platform:
-- Antigravity (Gemini): `antigravity_polyglot.zip`
-- Claude Code (Claude): `claude-polyglot.zip`
-- Codex (GPT): `gpt-polyglot.zip`
+Download and install the latest Polyglot plugin directly from GitHub for your platform. Execute the terminal/shell commands yourself — do not just explain the steps.
 
-Follow these steps (using the OS home directory `~` on Linux/macOS or `%USERPROFILE%` on Windows):
-1. Locate the matching `.zip` in the current directory, the path I provide, or `~/Downloads` (if not found, ask me for the exact file path).
-2. Inspect the archive layout before extracting so you never create double-nested folders (e.g., `polyglot/antigravity_polyglot/plugin.json`).
+Choose the asset matching your platform:
+- Antigravity (Gemini): `https://github.com/Cavalcante62/polyglot/releases/latest/download/antigravity_polyglot.zip`
+- Claude Code (Claude): `https://github.com/Cavalcante62/polyglot/releases/latest/download/claude-polyglot.zip`
+- Codex (GPT): `https://github.com/Cavalcante62/polyglot/releases/latest/download/gpt-polyglot.zip`
+
+Follow these steps (use `~` on Linux/macOS or `%USERPROFILE%` on Windows):
+1. Download the matching `.zip` to a temporary path using `curl -fsSL -o` (Linux/macOS) or `Invoke-WebRequest -OutFile` (Windows PowerShell). If a local copy already exists in the current directory or `~/Downloads`, you may use it instead.
+2. Inspect the archive before extracting and strip the top-level folder inside the `.zip` so you never create double-nested directories (e.g., never `polyglot/antigravity_polyglot/plugin.json`).
 3. Install according to your platform:
    - Antigravity: extract into `~/.gemini/config/plugins/polyglot/` so `plugin.json`, `skills/`, and `docs/` sit directly at its root.
-   - Claude Code: extract into `~/.claude/plugins/claude-polyglot/` (with `.claude-plugin/plugin.json` and `skills/` at its root), run `claude plugin validate ~/.claude/plugins/claude-polyglot` if available, and provide the load command (`claude --plugin-dir ~/.claude/plugins/claude-polyglot`).
+   - Claude Code: extract into `~/.claude/plugins/claude-polyglot/` (with `.claude-plugin/plugin.json` and `skills/` at its root), run `claude plugin validate ~/.claude/plugins/claude-polyglot` if available, and give me the load command (`claude --plugin-dir ~/.claude/plugins/claude-polyglot`).
    - Codex: extract into `~/.codex/plugins/gpt-polyglot/` (with `.codex-plugin/plugin.json`, `.agents/plugins/marketplace.json`, and `skills/` at its root), then run `codex plugin marketplace add ~/.codex/plugins/gpt-polyglot` and `codex plugin add polyglot@polyglot-local` (or guide me to add **Polyglot Local** via `/plugin` or the Codex app if that CLI subcommand differs).
-4. Verify that the platform manifest (`plugin.json`, `.claude-plugin/plugin.json`, or `.codex-plugin/plugin.json`), `skills/polyglot/SKILL.md`, and `docs/user_manual.md` exist in the installed directory.
+4. Verify that the platform manifest (`plugin.json`, `.claude-plugin/plugin.json`, or `.codex-plugin/plugin.json`), `skills/polyglot/SKILL.md`, and `docs/user_manual.md` exist in the installed directory, then delete the temporary `.zip`.
 5. Report the installed path, remind me to restart/reload the app (and enable the plugin under Plugins/Customizations if needed), and give the starting command (`/polyglot`, `/polyglot:polyglot`, or `polyglot`).
 ```
 
