@@ -40,18 +40,16 @@ Install the Polyglot plugin from the .zip archive matching your platform:
 - Claude Code (Claude): `claude-polyglot.zip`
 - Codex (GPT): `gpt-polyglot.zip`
 
-Follow these steps:
+Follow these steps (using the OS home directory `~` on Linux/macOS or `%USERPROFILE%` on Windows):
 1. Locate the matching `.zip` in the current directory, the path I provide, or `~/Downloads` (if not found, ask me for the exact file path).
 2. Inspect the archive layout before extracting so you never create double-nested folders (e.g., `polyglot/antigravity_polyglot/plugin.json`).
 3. Install according to your platform:
    - Antigravity: extract into `~/.gemini/config/plugins/polyglot/` so `plugin.json`, `skills/`, and `docs/` sit directly at its root.
    - Claude Code: extract into `~/.claude/plugins/claude-polyglot/` (with `.claude-plugin/plugin.json` and `skills/` at its root), run `claude plugin validate ~/.claude/plugins/claude-polyglot` if available, and provide the load command (`claude --plugin-dir ~/.claude/plugins/claude-polyglot`).
-   - Codex: extract into `~/.codex/plugins/gpt-polyglot/` (with `.codex-plugin/plugin.json`, `.agents/plugins/marketplace.json`, and `skills/` at its root) and run `codex plugin marketplace add ~/.codex/plugins/gpt-polyglot` and `codex plugin add polyglot@polyglot-local`.
-4. Verify that the manifest (`plugin.json`), `skills/polyglot/SKILL.md`, and `docs/user_manual.md` exist in the installed directory.
-5. Report the installed path, remind me to restart/reload the app to activate the plugin, and give the starting command.
+   - Codex: extract into `~/.codex/plugins/gpt-polyglot/` (with `.codex-plugin/plugin.json`, `.agents/plugins/marketplace.json`, and `skills/` at its root), then run `codex plugin marketplace add ~/.codex/plugins/gpt-polyglot` and `codex plugin add polyglot@polyglot-local` (or guide me to add **Polyglot Local** via `/plugin` or the Codex app if that CLI subcommand differs).
+4. Verify that the platform manifest (`plugin.json`, `.claude-plugin/plugin.json`, or `.codex-plugin/plugin.json`), `skills/polyglot/SKILL.md`, and `docs/user_manual.md` exist in the installed directory.
+5. Report the installed path, remind me to restart/reload the app (and enable the plugin under Plugins/Customizations if needed), and give the starting command (`/polyglot`, `/polyglot:polyglot`, or `polyglot`).
 ```
-
----
 
 ## Skills Overview
 
