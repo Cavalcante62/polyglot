@@ -4,8 +4,6 @@ Required Notice: Copyright (c) 2026 Cavalcante62 (https://github.com/Cavalcante6
 
 <https://polyformproject.org/licenses/noncommercial/1.0.0>
 
-<https://polyformproject.org/licenses/noncommercial/1.0.0>
-
 ## Acceptance
 
 In order to get any license under these terms, you must agree to them as both strict obligations and conditions to all your licenses.
